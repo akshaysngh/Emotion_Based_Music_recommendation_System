@@ -1,0 +1,44 @@
+# Python cache and compiled files
+_pycache_/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and debug files
+*.log
+*.tmp
+*.bak
+
+# Data files (optional, keep if large or sensitive)
+*.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+.venv/*
+python=3.10/*
